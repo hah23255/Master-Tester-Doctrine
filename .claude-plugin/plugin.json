@@ -1,0 +1,7 @@
+{
+  "name": "master-tester",
+  "description": "Two skills: master-tester-doctrine for writing and judging tests, master-tester-audit for auditing code, pull requests and third-party reports.",
+  "version": "2.0.1",
+  "author": { "name": "H_A_Hristov" },
+  "license": "Apache-2.0"
+}
