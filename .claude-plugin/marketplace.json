@@ -1,0 +1,12 @@
+{
+  "name": "master-tester-doctrine",
+  "description": "Testing and audit doctrine skills",
+  "owner": { "name": "H_A_Hristov" },
+  "plugins": [
+    {
+      "name": "master-tester",
+      "source": "./",
+      "description": "Testing doctrine and audit doctrine as two separate skills"
+    }
+  ]
+}
