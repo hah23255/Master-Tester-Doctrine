@@ -1,13 +1,13 @@
 # Master-Tester-Doctrine
 
-[English](README.md) | **简体中文** | [Deutsch](README.de.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [Български](README.bg.md)
+[English](../README.md) | **简体中文** | [Deutsch](README.de.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [Български](README.bg.md)
 
 软件测试与审计规则，打包为两个技能（skill）。适合编写、评审或审计代码的工程师。脚本和配置适用于 TypeScript 和 JavaScript。
 
 | 技能 | 用途 | 语言 |
 |---|---|---|
-| [`master-tester-doctrine`](skills/master-tester-doctrine/SKILL.md) | 编写、评审和调试测试；CI 中的测试门禁 | 规则：任何语言。脚本和配置：TypeScript 和 JavaScript |
-| [`master-tester-audit`](skills/master-tester-audit/SKILL.md) | 审计代码库、拉取请求或第三方报告，严重程度分为 S0 至 S4 | 任何语言 |
+| [`master-tester-doctrine`](../skills/master-tester-doctrine/SKILL.md) | 编写、评审和调试测试；CI 中的测试门禁 | 规则：任何语言。脚本和配置：TypeScript 和 JavaScript |
+| [`master-tester-audit`](../skills/master-tester-audit/SKILL.md) | 审计代码库、拉取请求或第三方报告，严重程度分为 S0 至 S4 | 任何语言 |
 
 ## 历史
 
@@ -80,4 +80,4 @@ bash tests/check-doctrine-scripts.sh skills/master-tester-doctrine
 
 ## 作者与许可证
 
-H_A_Hristov。采用 [Apache License 2.0](LICENSE) 许可。变更见[更新日志](skills/master-tester-doctrine/CHANGELOG.md)。
+H_A_Hristov。采用 [Apache License 2.0](../LICENSE) 许可。变更见[更新日志](../skills/master-tester-doctrine/CHANGELOG.md)。

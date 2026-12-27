@@ -1,13 +1,13 @@
 # Master-Tester-Doctrine
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | **Български**
+[English](../README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | **Български**
 
 Правила за тестване и одит на софтуер, оформени като два скила. За инженери, които пишат, преглеждат или одитират код. Скриптовете и конфигурациите са за TypeScript и JavaScript.
 
 | Скил | Предназначение | Език |
 |---|---|---|
-| [`master-tester-doctrine`](skills/master-tester-doctrine/SKILL.md) | Писане, преглед и отстраняване на грешки в тестове; тестови проверки в CI | Правила: всеки. Скриптове и конфигурации: TypeScript и JavaScript |
-| [`master-tester-audit`](skills/master-tester-audit/SKILL.md) | Одит на кодова база, pull request или доклад на трета страна, със степени на тежест от S0 до S4 | Всеки |
+| [`master-tester-doctrine`](../skills/master-tester-doctrine/SKILL.md) | Писане, преглед и отстраняване на грешки в тестове; тестови проверки в CI | Правила: всеки. Скриптове и конфигурации: TypeScript и JavaScript |
+| [`master-tester-audit`](../skills/master-tester-audit/SKILL.md) | Одит на кодова база, pull request или доклад на трета страна, със степени на тежест от S0 до S4 | Всеки |
 
 ## История
 
@@ -80,4 +80,4 @@ bash tests/check-doctrine-scripts.sh skills/master-tester-doctrine
 
 ## Автор и лиценз
 
-H_A_Hristov. Лицензирано под [Apache License 2.0](LICENSE). Промените са описани в [дневника на промените](skills/master-tester-doctrine/CHANGELOG.md).
+H_A_Hristov. Лицензирано под [Apache License 2.0](../LICENSE). Промените са описани в [дневника на промените](../skills/master-tester-doctrine/CHANGELOG.md).

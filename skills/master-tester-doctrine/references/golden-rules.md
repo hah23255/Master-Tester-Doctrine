@@ -147,7 +147,7 @@ it('should X when Y', async () => {
 
 **The rule.** A test is unproven until you have **watched it fail** by intentionally breaking the production code, then **watched it pass** by restoring the code. Green tests that have never been red are not real tests.
 
-**Why.** It is trivially easy to write a test that asserts the value the mock returns, which would pass even if the production code did nothing. Mutation testing (Stryker) institutionalizes this principle; the manual version is the fail-then-pass cycle in [`references/zero-trust-protocol.md`](./zero-trust-protocol.md#verify).
+**Why.** It is trivially easy to write a test that asserts the value the mock returns, which would pass even if the production code did nothing. Mutation testing (Stryker) institutionalizes this principle; the manual version is the fail-then-pass cycle in [`references/zero-trust-protocol.md`](./zero-trust-protocol.md#verify--the-behavior-is-what-you-think-it-is).
 
 **How (enforce).**
 - Personal discipline during VERIFY gate.

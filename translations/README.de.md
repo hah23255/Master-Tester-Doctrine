@@ -1,13 +1,13 @@
 # Master-Tester-Doctrine
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **Deutsch** | [한국어](README.ko.md) | [日本語](README.ja.md) | [Български](README.bg.md)
+[English](../README.md) | [简体中文](README.zh-CN.md) | **Deutsch** | [한국어](README.ko.md) | [日本語](README.ja.md) | [Български](README.bg.md)
 
 Regeln für das Testen und Auditieren von Software, verpackt als zwei Skills. Für Ingenieure, die Code schreiben, prüfen oder auditieren. Skripte und Konfigurationen sind für TypeScript und JavaScript.
 
 | Skill | Wofür | Sprache |
 |---|---|---|
-| [`master-tester-doctrine`](skills/master-tester-doctrine/SKILL.md) | Tests schreiben, prüfen und debuggen; Test-Gates in der CI | Regeln: jede. Skripte und Konfigurationen: TypeScript und JavaScript |
-| [`master-tester-audit`](skills/master-tester-audit/SKILL.md) | Audit einer Codebasis, eines Pull Requests oder eines Berichts von Dritten, mit Schweregraden von S0 bis S4 | Jede |
+| [`master-tester-doctrine`](../skills/master-tester-doctrine/SKILL.md) | Tests schreiben, prüfen und debuggen; Test-Gates in der CI | Regeln: jede. Skripte und Konfigurationen: TypeScript und JavaScript |
+| [`master-tester-audit`](../skills/master-tester-audit/SKILL.md) | Audit einer Codebasis, eines Pull Requests oder eines Berichts von Dritten, mit Schweregraden von S0 bis S4 | Jede |
 
 ## Geschichte
 
@@ -80,4 +80,4 @@ Die Prüfung verwendet Platzhalter für npm und npx. Sie installiert nichts und 
 
 ## Autor und Lizenz
 
-H_A_Hristov. Lizenziert unter der [Apache License 2.0](LICENSE). Änderungen stehen im [Änderungsprotokoll](skills/master-tester-doctrine/CHANGELOG.md).
+H_A_Hristov. Lizenziert unter der [Apache License 2.0](../LICENSE). Änderungen stehen im [Änderungsprotokoll](../skills/master-tester-doctrine/CHANGELOG.md).

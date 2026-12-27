@@ -1,13 +1,13 @@
 # Master-Tester-Doctrine
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | **한국어** | [日本語](README.ja.md) | [Български](README.bg.md)
+[English](../README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | **한국어** | [日本語](README.ja.md) | [Български](README.bg.md)
 
 소프트웨어 테스트와 감사를 위한 규칙을 두 개의 스킬로 묶었습니다. 코드를 작성하거나 리뷰하거나 감사하는 엔지니어를 위한 것입니다. 스크립트와 설정은 TypeScript와 JavaScript용입니다.
 
 | 스킬 | 용도 | 언어 |
 |---|---|---|
-| [`master-tester-doctrine`](skills/master-tester-doctrine/SKILL.md) | 테스트 작성, 리뷰, 디버깅; CI의 테스트 게이트 | 규칙: 모든 언어. 스크립트와 설정: TypeScript와 JavaScript |
-| [`master-tester-audit`](skills/master-tester-audit/SKILL.md) | 코드베이스, 풀 리퀘스트 또는 제3자 보고서 감사, 심각도 S0~S4 | 모든 언어 |
+| [`master-tester-doctrine`](../skills/master-tester-doctrine/SKILL.md) | 테스트 작성, 리뷰, 디버깅; CI의 테스트 게이트 | 규칙: 모든 언어. 스크립트와 설정: TypeScript와 JavaScript |
+| [`master-tester-audit`](../skills/master-tester-audit/SKILL.md) | 코드베이스, 풀 리퀘스트 또는 제3자 보고서 감사, 심각도 S0~S4 | 모든 언어 |
 
 ## 연혁
 
@@ -80,4 +80,4 @@ bash tests/check-doctrine-scripts.sh skills/master-tester-doctrine
 
 ## 저자와 라이선스
 
-H_A_Hristov. [Apache License 2.0](LICENSE)에 따라 배포됩니다. 변경 사항은 [변경 기록](skills/master-tester-doctrine/CHANGELOG.md)에 있습니다.
+H_A_Hristov. [Apache License 2.0](../LICENSE)에 따라 배포됩니다. 변경 사항은 [변경 기록](../skills/master-tester-doctrine/CHANGELOG.md)에 있습니다.
