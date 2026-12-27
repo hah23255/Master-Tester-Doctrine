@@ -1,6 +1,6 @@
 # Master-Tester-Doctrine
 
-**English** | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [Български](README.bg.md)
+**English** | [简体中文](translations/README.zh-CN.md) | [Deutsch](translations/README.de.md) | [한국어](translations/README.ko.md) | [日本語](translations/README.ja.md) | [Български](translations/README.bg.md)
 
 Rules for testing and auditing software, packaged as two skills. For engineers who write, review or audit code. Scripts and configs are for TypeScript and JavaScript.
 

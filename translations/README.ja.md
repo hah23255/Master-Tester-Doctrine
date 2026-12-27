@@ -1,13 +1,13 @@
 # Master-Tester-Doctrine
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [한국어](README.ko.md) | **日本語** | [Български](README.bg.md)
+[English](../README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [한국어](README.ko.md) | **日本語** | [Български](README.bg.md)
 
 ソフトウェアのテストと監査のためのルールを、2 つのスキルにまとめたものです。コードを書く、レビューする、または監査するエンジニア向けです。スクリプトと設定は TypeScript と JavaScript 用です。
 
 | スキル | 用途 | 言語 |
 |---|---|---|
-| [`master-tester-doctrine`](skills/master-tester-doctrine/SKILL.md) | テストの作成、レビュー、デバッグ。CI のテストゲート | ルール：すべての言語。スクリプトと設定：TypeScript と JavaScript |
-| [`master-tester-audit`](skills/master-tester-audit/SKILL.md) | コードベース、プルリクエスト、第三者の報告書の監査。重大度は S0 から S4 | すべての言語 |
+| [`master-tester-doctrine`](../skills/master-tester-doctrine/SKILL.md) | テストの作成、レビュー、デバッグ。CI のテストゲート | ルール：すべての言語。スクリプトと設定：TypeScript と JavaScript |
+| [`master-tester-audit`](../skills/master-tester-audit/SKILL.md) | コードベース、プルリクエスト、第三者の報告書の監査。重大度は S0 から S4 | すべての言語 |
 
 ## 経緯
 
@@ -80,4 +80,4 @@ bash tests/check-doctrine-scripts.sh skills/master-tester-doctrine
 
 ## 作者とライセンス
 
-H_A_Hristov。[Apache License 2.0](LICENSE) の下で提供されます。変更点は[変更履歴](skills/master-tester-doctrine/CHANGELOG.md)にあります。
+H_A_Hristov。[Apache License 2.0](../LICENSE) の下で提供されます。変更点は[変更履歴](../skills/master-tester-doctrine/CHANGELOG.md)にあります。
